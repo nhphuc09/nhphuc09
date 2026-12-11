@@ -23,11 +23,11 @@
 <!-- profile-stats:start -->
 **23 contributions in the last year**
 
-<sub>Updated 10 Dec 2026, 22:44 UTC · Refreshes every 6 hours from [GitHub](https://github.com/users/nhphuc09/contributions).</sub>
+<sub>Updated 11 Dec 2026, 15:06 UTC · Refreshes every 6 hours from [GitHub](https://github.com/users/nhphuc09/contributions).</sub>
 <!-- profile-stats:end -->
 
 <p align="center">
-  <img src="./hollow-knight-contributions-live.svg?v=20261210224450" alt="Contribution calendar generated from current public GitHub data for nhphuc09." width="100%" />
+  <img src="./hollow-knight-contributions-live.svg?v=20261211150613" alt="Contribution calendar generated from current public GitHub data for nhphuc09." width="100%" />
 </p>
 <p align="center">
   <img src="./hollow-knight-footer.svg" alt="Moonlit gothic ornament." width="100%" />
