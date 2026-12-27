@@ -1,49 +1,14 @@
 {
   "username": "nhphuc09",
   "source_url": "https://github.com/users/nhphuc09/contributions",
-  "source_sha256": "66733871262b4329666b46c54b26b0ba8220a219597fb82fe3cc7514429bcc60",
+  "source_sha256": "3a6cfc9410da9825886b031a4c9e968796e3e852be6af56dc95f613304924a64",
   "source_heading": "48 contributions in the last year",
   "total_contributions": 48,
   "date_range": {
-    "start": "2025-12-21",
-    "end": "2026-12-26"
+    "start": "2025-12-28",
+    "end": "2026-12-27"
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "level": 1,
@@ -1863,6 +1828,11 @@
       "date": "2026-12-26",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-27",
+      "level": 0,
+      "count": 0
     }
   ],
   "profile": {
@@ -1870,5 +1840,5 @@
     "public_repositories": 14,
     "followers": 0
   },
-  "updated_at_utc": "2026-12-26T21:49:55+00:00"
+  "updated_at_utc": "2026-12-27T05:44:59+00:00"
 }
